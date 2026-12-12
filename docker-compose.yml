@@ -1,0 +1,16 @@
+# Local PostgreSQL 16 for development and tests (matches the delivery stack).
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: track
+      POSTGRES_PASSWORD: track
+      POSTGRES_DB: track_metrics
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U track -d track_metrics"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+

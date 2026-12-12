@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.pytest_cache/
+# Delivery workspace artifacts: never part of the published repository.
+problem.json
+REQUIREMENT.md
+session-id.txt
+HANDOFF.md
+REVIEW.md
+BLOCKER.md
+evidence/
+*_env.ps1
+SOLUTION.md
